@@ -1,4 +1,4 @@
-<h1 align="center">Halo, saya Indra 👋</h1>
+<h1 align="center">Halo, saya Indra Bachtiar Zakaria 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Mahasiswa+Pendidikan+Teknologi+Informasi;Full-Stack+%26+AI+Developer;Building+EdTech+for+Indonesia" alt="Typing SVG" />
